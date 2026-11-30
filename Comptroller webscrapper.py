@@ -11,7 +11,7 @@ builds an Excel workbook from it:
                     unique bondId (needed to look up details)
   Layer 3  details  one request per bondId for ballot language, votes, tax
                     rates and VATRE rates (undocumented feed; slowest layer)
-
+ 
 STEPS (run one at a time, in this order the first time)
 -------------------------------------------------------
   csv      download the official CSV and save it with today's date
